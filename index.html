@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#605494"><title>ГЕЛЯ С ДР !!!</title>
+<link rel="preload" href="meme.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="objects/st20.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="0">
+<button id="back" aria-label="Назад" hidden>←</button>
+<main>
+<section class="intro">
+<div class="crowd left" aria-hidden="true"><img src="lol.jpg" alt=""></div>
+<div class="crowd right" aria-hidden="true"><img src="lol.jpg" alt=""></div>
+<h1>КОГДА У ГЕЛИ ДР</h1>
+<div class="staged">
+<b class="query">?</b>
+<img id="seat" draggable="false" src="objects/st20.webp" alt="Табуретка с именинным смайлом" role="slider" aria-label="Покрутить табуретку" tabindex="0" aria-valuemin="0" aria-valuemax="350" aria-valuenow="20">
+<b class="query">?</b>
+</div>
+<h2>А ТЫ ТАБУРЕТКА</h2>
+<button class="push" data-go="1">поздравить</button>
+</section>
+<section class="customs" hidden>
+<h2>ГОСПОЖА ОГУРЦОВА</h2>
+<div class="idpics">
+<img class="inspector" src="3.jpg" alt="Инспектор Огурцова">
+<div id="document"><img src="gel-full.jpg" alt="Геля" id="passport"><b>?</b></div>
+</div>
+<p class="flat" id="order">фото на паспорт есть?</p>
+<button id="idbtn" class="push">есть</button>
+</section>
+<section class="pals" hidden>
+<h2>Я БУДУ ОДНА</h2>
+<div id="compare">
+<img src="sofa.webp" alt="Компания на диване">
+<img class="group" src="2.jpg" alt="Геля и парни">
+<span></span><input id="range" type="range" min="0" max="100" value="92" aria-label="Сравнить фотографии">
+</div>
+<h3 id="groupLine">ТОЖЕ Я</h3>
+<button id="match" class="push">проверить</button>
+</section>
+<section hidden class="cinema">
+<h2>ГЕЛЯ БЕЗ КОНТЕКСТА</h2>
+<video id="film" playsinline controls preload="none" src="gel.mp4" poster="gel.jpg"></video>
+<button class="push" data-go="4">где подарки</button>
+</section>
+<section hidden class="gifts">
+<h2 id="giftTitle">ДЕНЬГИ ЕСТЬ</h2>
+<div class="boxes">
+<button aria-label="Открыть первый подарок" class="box"><img class="parcel" src="objects/gift30.webp" alt=""><span class="prize"><img src="5.jpg" alt="Надкушенный бургер"><b>бургер</b></span></button>
+<button aria-label="Открыть второй подарок" class="box"><img class="parcel" src="objects/gift60.webp" alt=""><span class="prize"><img src="loot.jpg" alt="100 молдавских леев"><b>100 лей</b></span></button>
+<button aria-label="Открыть третий подарок" class="box"><img class="parcel" src="objects/gift10.webp" alt=""><span class="prize"><img src="loot.jpg" alt="Сухарики с бужениной"><b>сухарики</b></span></button>
+</div>
+<p id="giftLine" aria-live="polite" class="flat">нажми на все три</p>
+<button id="toCake" class="push" hidden data-go="5">а торт</button>
+</section>
+<section class="sweet" hidden>
+<h2 id="wish">ЗАГАДЫВАЙ</h2>
+<div class="cake"><img src="cake.webp" alt="Торт с вишней">
+<button class="fire" aria-label="Задуть первую свечу"></button><button class="fire" aria-label="Задуть вторую свечу"></button><button class="fire" aria-label="Задуть третью свечу"></button>
+</div>
+<p class="flat" id="hint">тыкни в огоньки</p><button class="push" data-go="6" hidden id="who">кто это всё купил</button>
+</section>
+<section class="sender" hidden>
+<h2>ОТ САМОГО ЛУЧШЕГО,<br>ПРЕКРАСНОГО И НЕЗАМЕНИМОГО<br>МУЖЧИНЫ В ЕЁ ЖИЗНИ</h2>
+<div class="double"><img src="6.jpg" alt="Лёша"><img src="7.jpg" alt="И тоже Лёша"></div>
+<h3>ЛЁШИ КСЯОМИ</h3>
+<button class="push" data-go="7">он ещё тут?</button>
+</section>
+<section class="palm" hidden>
+<h2>ДА Я ТУТ</h2>
+<div class="portrait">
+<img src="lesha.jpg" alt="Лёша держит сердце">
+<img src="objects/heart0.webp" id="heart" alt="Вращающееся красное сердце" role="slider" aria-label="Крутить сердце" tabindex="0" aria-valuemin="0" aria-valuemax="354" aria-valuenow="0" draggable="false">
+</div>
+<p class="flat" id="heartLine">покрути сердечко</p>
+<button class="push" data-go="8">забрать себе</button>
+</section>
+<section class="note" hidden>
+<article>
+<h2>ГЕЛЬ, С ДНЁМ РОЖДЕНИЯ!</h2>
+<p>Знаешь, я иногда вижу какую-нибудь полную хуйню и ещё до того, как сам начинаю смеяться, уже думаю, как ты с неё заржёшь.</p>
+<p>Мне очень нравится, что мне есть кому это скинуть. И что этот человек — ты.</p>
+<p>Хочу, чтобы в этом году у тебя получилось то самое, про что ты сейчас подумала, когда задувала свечки. А ещё хочу почаще видеть, как ты смеёшься, вживую.</p>
+<p>Лю тебя очень. <span>♥</span></p><p class="signed">твой Лёша</p>
+</article>
+<button class="push" id="restart">ещё раз</button>
+</section>
+</main>
+<aside aria-label="Музыка">
+<audio preload="metadata" id="audio" src="1.mp3"></audio>
+<div class="player">
+<button id="cover" aria-label="Показать плейлист" aria-expanded="false" aria-controls="list"><img src="stool.jpg" alt=""></button>
+<div id="readout">
+<button id="about" aria-label="Открыть список треков"><span>АХУЕННЫЙ ПЛЕЙЛИСТ ОТ АЛЕКСЕЯ КСЯОМИ</span></button>
+<div class="song"><b id="title">01. табуретка</b> <span id="timer">0:00</span></div>
+<input id="seek" aria-label="Перемотать песню" type="range" step=".1" min="0" max="80" value="0">
+</div>
+<div class="transport"><button id="prev" aria-label="Предыдущий трек">◀◀</button><button id="play" aria-label="Включить музыку">▶</button><button id="next" aria-label="Следующий трек">▶▶</button></div>
+</div>
+<div id="list" hidden><button class="close" aria-label="Закрыть">×</button><b>Для вас играет ахуенный плейлист от Алексея Ксяоми</b>
+<button class="track"><img src="stool.jpg" alt="">01. табуретка</button>
+<button class="track"><img src="lol.jpg" alt="">02. пельмени</button>
+<button class="track"><img src="laser.jpg" alt="">03. баксы</button>
+<label>громкость <input id="volume" type="range" value="65" max="100"></label>
+</div>
+</aside>
+<div aria-hidden="true" id="burst"></div>
+<script src="app.js"></script></body></html>
