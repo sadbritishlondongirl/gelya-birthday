@@ -151,8 +151,8 @@ $('#idbtn').onclick=()=>{
  $('#passport').src=['gel-full.jpg','4.jpg','4.jpg'][id-1]
  $('#passport').alt=id===1?'Фото Гели':'Фото Гели крупным планом'
  if(id===3)$('#document').classList.add('done')
- $('#order').textContent=['а покрупнее можно','можно было и не настолько','с кем едете?'][id-1]
- $('#idbtn').textContent=['приблизить','это я','одна'][id-1]
+ $('#order').textContent=['наверное у нее да)','или у нее)))','ну хорошо))'][id-1]
+ $('#idbtn').textContent=['нее))','даааа))','тыка)'][id-1]
 }
 let matched=false,slide
 function compare(n){
