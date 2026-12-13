@@ -210,17 +210,32 @@ all('.fire').forEach(b=>b.onclick=()=>{
   $('#who').hidden=false;rain()
  }
 })
+// Restore the original page copy, including edits made in index.html.
+const initialLabels = [
+ '#order', '#idbtn', '#groupLine', '#match', '#giftTitle',
+ '#giftLine', '#wish', '#hint', '#heartLine'
+].map(selector => {
+ const element = $(selector)
+ return [element, element.textContent]
+})
+const giftLabels = boxes.map(box => box.getAttribute('aria-label'))
+
 $('#restart').onclick=()=>{
- id=0;$('#document').classList.remove('present','done')
- $('#order').textContent='фото на паспорт есть?';$('#idbtn').textContent='есть'
- matched=false;cancelAnimationFrame(slide)
- $('#range').value=92;$('#compare').style.setProperty('--split','92%')
- $('#groupLine').textContent='ТОЖЕ Я';$('#match').textContent='проверить'
- boxes.forEach((b,i)=>{b.disabled=false;b.classList.remove('open');b.setAttribute('aria-label','Открыть подарок '+(i+1))})
- $('#giftTitle').textContent='ДЕНЬГИ ЕСТЬ'
- $('#giftLine').textContent='нажми на все три';$('#toCake').hidden=true
- all('.fire').forEach(b=>b.disabled=false);$('#wish').textContent='ЗАГАДЫВАЙ'
- $('#hint').textContent='тыкни в огоньки';$('#who').hidden=true
- $('#heartLine').textContent='покрути сердечко'
- video.currentTime=0;go(0)
+ cancelAnimationFrame(slide)
+ id=0
+ matched=false
+ $('#document').classList.remove('present','done')
+ $('#range').value=$('#range').defaultValue
+ $('#compare').style.setProperty('--split',$('#range').value+'%')
+ for(const [element, text] of initialLabels) element.textContent=text
+ boxes.forEach((box,i)=>{
+  box.disabled=false
+  box.classList.remove('open')
+  box.setAttribute('aria-label',giftLabels[i])
+ })
+ $('#toCake').hidden=true
+ all('.fire').forEach(b=>b.disabled=false)
+ $('#who').hidden=true
+ video.currentTime=0
+ go(0)
 }
