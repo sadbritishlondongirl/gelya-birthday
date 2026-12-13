@@ -5,7 +5,7 @@ const pages=all('section'),video=$('#film'),music=$('#audio'),back=$('#back')
 let page=0,track=0,wantMusic=false,decided=false,fireTimer
 const tracks=[['арома соли для ванны))','stool.jpg',80.09],['пельмени','lol.jpg',67.37],['хоууулиии XD','laser.jpg',118.65]]
 function synced(){
- $('#play').textContent=music.paused?'▶':'Ⅱ'
+ $('#play').textContent=music.paused?'⏻':'Ⅱ'
  $('#play').setAttribute('aria-label',music.paused?'Включить музыку':'Пауза')
 }
 function listen(){
