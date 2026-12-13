@@ -37,7 +37,7 @@ body:is([data-scene="1"],[data-scene="4"],[data-scene="5"],[data-scene="7"]){bac
 #document.present img{display:block}#document.present b{display:none}
 #document.present{border:none;animation:stamp .35s both}
 @keyframes stamp{0%{transform:scale(1.65) rotate(21deg)}80%{transform:scale(.92) rotate(-5deg)}}
-#document.done:after{content:"ПОХОЖА";position:absolute;bottom:13%;color:#d40000;border:6px double;font:bold min(5.2vw,5svh) monospace;rotate:-14deg;background:#fffa;padding:.2em .4em;animation:stamp .3s}
+#document.done:after{content:"дать на рот";position:absolute;bottom:13%;color:#d40000;border:6px double;font:bold min(5.2vw,5svh) monospace;rotate:-14deg;background:#fffa;padding:.2em .4em;animation:stamp .3s}
 body[data-scene="2"]{background:#1c1916}
 #compare{position:relative;width:min(96vw,84svh);height:min(59svh,92vw);--split:92%;margin:1.7svh auto 0}
 #compare img,#range{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
