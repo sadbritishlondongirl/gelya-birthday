@@ -161,7 +161,7 @@ function compare(n){
  if(!matched){
   matched=true
   $('#groupLine').textContent='ПРОСТО ПЕРЕОДЕЛИСЬ'
-  $('#match').textContent='видеодоказательства'
+  $('#match').textContent='видео пруф'
  }
 }
 $('#range').oninput=e=>{cancelAnimationFrame(slide);compare(+e.target.value)}
@@ -196,8 +196,8 @@ boxes.forEach((b,i)=>{
   const count=boxes.filter(e=>e.disabled).length
   $('#giftLine').textContent=['я попробовал. норм','сто лей. пересчитай','буженина пикантная'][i]
   if(count===3){
-   $('#giftTitle').textContent='ВСЁ ТВОЁ'
-   $('#giftLine').textContent='кроме укуса'
+   $('#giftTitle').textContent='все тебе'
+   $('#giftLine').textContent='но тока в джпг'
    $('#toCake').hidden=false
   }
  }
