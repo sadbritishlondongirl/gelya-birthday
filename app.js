@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
 const pages=all('section'),video=$('#film'),music=$('#audio'),back=$('#back')
 let page=0,track=0,wantMusic=false,decided=false,fireTimer
-const tracks=[['айм филинг лонли(','stool.jpg',80.09],['пельмени','lol.jpg',67.37],['хоууулиии XD','laser.jpg',118.65]]
+const tracks=[['айм филинг лонли Хс','stool.jpg',80.09],['пельмени','lol.jpg',67.37],['хоууулиии XD','laser.jpg',118.65]]
 function synced(){
  $('#play').textContent=music.paused?'⏻':'Ⅱ'
  $('#play').setAttribute('aria-label',music.paused?'Включить музыку':'Пауза')
